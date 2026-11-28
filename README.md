@@ -40,11 +40,8 @@ In un-denoised full-run scans, **Frustration** displays elevated raw modularity 
 ## 4-Panel Dashboard Overview
 
 1. **Panel A — Task BOLD Engagement:** Distribution of regional signal dynamics across Boredom, Flow, and Frustration.
-<img width="1937" height="1267" alt="download" src="https://github.com/user-attachments/assets/8c4ea212-a8f1-422e-bd2f-970b0c96d9b4" />
 2. **Panel B — Standardized Neuro-Dynamical Factors:** Z-scored comparison across Network Modularity, Control–Attention Sync, DMN Suppression, and Signal Stability.
-<img width="1937" height="1267" alt="download (1)" src="https://github.com/user-attachments/assets/24326f94-802a-4132-a13f-14081277d46e" />
 3. **Panel C — Network Rewiring Heatmap:** Functional connectivity shifts (`Flow − Frustration`) aggregated across canonical MSDL networks (`DMN`, `DorsAttn`, `Frontoparietal`, `Salience`, `Motor`, `Vis`).
-<img width="1937" height="1267" alt="download (2)" src="https://github.com/user-attachments/assets/095a6f4f-a5f1-4817-ab8b-87a270b56e68" />
 4. **Panel D — 3D Glass Brain Connectome:** Anatomical projection of the top 8% Flow-enhanced functional pathways.
 <img width="1937" height="1267" alt="download (3)" src="https://github.com/user-attachments/assets/1a1c2e4a-012c-4c7a-98d2-ea696bb647e3" />
 
